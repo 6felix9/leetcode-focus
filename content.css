@@ -1,0 +1,4 @@
+/* Only applies while focus mode is on (content.js adds the class to <html>). */
+html.lcf-on [data-lcf-hide] {
+  display: none !important;
+}
