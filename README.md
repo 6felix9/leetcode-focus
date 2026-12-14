@@ -25,7 +25,7 @@ LeetCode Focus is a Chrome extension with two features:
 1. Clone this repository:
 
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/6felix9/leetcode-focus.git
    ```
 
 2. Open Chrome and go to `chrome://extensions`.
