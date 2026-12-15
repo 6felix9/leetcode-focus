@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="icons/icon128.png">
-    <img src="icons/logo-light.png" alt="LeetCode Focus logo" width="96">
+    <source media="(prefers-color-scheme: dark)" srcset="icons/logo-dark.png">
+    <img src="icons/logo.png" alt="LeetCode Focus logo" width="96">
   </picture>
 </p>
 
