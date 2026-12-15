@@ -11,6 +11,10 @@
   Practice LeetCode like a real interview: just the question and a blank notepad.
 </p>
 
+<p align="center">
+  <img src="docs/before-after.png" alt="A LeetCode problem with Focus mode off and on" width="760">
+</p>
+
 ---
 
 ## Overview
